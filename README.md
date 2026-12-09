@@ -1,20 +1,15 @@
-## 안녕하세요, 온디바이스 AI·임베디드 SW 개발자를 준비하는 이재권 입니다.
-___
+## 👋 안녕하세요, 온디바이스 AI·임베디드 SW 개발자를 준비하는 이재권입니다
 
-### 수상·수료 이력
+- 🎓 KDT AI캠퍼스 온디바이스AI SW개발 2기 (2026.11 ~ 2027.06)
+- 🔧 관심 분야: 임베디드 리눅스, 펌웨어, 엣지 AI 추론 최적화
 
-___
-### 주요프로젝트목록
-- **[점심선택룰렛게임](https://github.com/ljg95/Project1-Choose_lunch_roulette)**:
-**CorTex-M4 보드에서 DC모터의 회전 방향과 속도를 UART명령과 사용자 버튼 제어 - 상황에 따라 부저 사운드 및 외부 LED 패턴 연출**
+### 🛠 기술 스택
+C · Python · ARM Cortex-M4 · Embedded Linux · Git
 
-___
-### 실습 기록
-- **[백준허브](https://github.com/ljg95/Algorithm_C)**
+### 🧠 프로젝트
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [점심선택룰렛게임](https://github.com/ljg95/Project1-Choose_lunch_roulette) | Cortex-M4 보드에서 UART 명령과 버튼으로 DC모터의 회전 방향·속도를 제어하고, 상황에 따라 타이머를 이용한 부저 사운드와 LED 패턴을 연출 | C, ARM Cortex-M4, UART, Timer |
 
-___
-### 기술 스택
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![ARM_Cortex-M4](https://img.shields.io/badge/ARM__Cortex--M4-0091BD?style=for-the-badge&logo=arm&logoColor=white)
-![Embedded Linux](https://img.shields.io/badge/Embedded%20Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 📚 실습 기록
+- [Algorithm_C](https://github.com/ljg95/Algorithm_C) — 백준 C 풀이 (백준허브 자동 기록)
